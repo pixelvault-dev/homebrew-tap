@@ -1,6 +1,6 @@
 cask "pixelvault" do
-  version "0.3.1"
-  sha256 "859b71a57ea5d64bbe6582dd221e677e69949e6b9684454596dd563ec2d8e591"
+  version "0.3.3"
+  sha256 "a2a43b65226e500e17023cfd81632621a346f36af664186294436e913022d934"
 
   url "https://github.com/pixelvault-dev/desktop/releases/download/v#{version}/PixelVault_#{version}_universal.dmg",
       verified: "github.com/pixelvault-dev/desktop/"
